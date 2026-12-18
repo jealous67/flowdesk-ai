@@ -1,3 +1,6 @@
 node_modules/
 .env*
 .DS_Store
+snapshot.json
+leads.jsonl
+__pycache__/
